@@ -1,0 +1,23 @@
+{
+  "num_samples": 480,
+  "num_classes": 8,
+  "classes": [
+    "CALL_ME",
+    "FIST",
+    "I_LOVE_YOU",
+    "OK_SIGN",
+    "OPEN_PALM",
+    "PEACE",
+    "THUMBS_DOWN",
+    "THUMBS_UP"
+  ],
+  "test_accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "epochs_trained": 40,
+  "plots": {
+    "history": "training_history.png",
+    "confusion_matrix": "confusion_matrix.png"
+  }
+}

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.db
+
+# Node / React
+node_modules/
+dist/
+.DS_Store
+
+# Large datasets / weights
+*.task
+*.h5
